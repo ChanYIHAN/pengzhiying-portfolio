@@ -1,0 +1,98 @@
+:root {
+  color-scheme: dark;
+  --bg: #08070c;
+  --bg2: #100d17;
+  --bg3: #1a1326;
+  --card: #15101e;
+  --border: #b995ff2c;
+  --text: #faf6ff;
+  --text2: #b2a6c1;
+  --text3: #d3c9df;
+  --blue: #b18aff;
+  --blue2: #cbb2ff;
+  --purple: #cbb2ff;
+  --accent-glow: 0 0 26px #a373ff38;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 700px 500px at 86% 5%, #27143f 0%, transparent 75%),
+    radial-gradient(ellipse 550px 380px at 30% 0%, #171020 0%, transparent 75%),
+    var(--bg);
+}
+
+.sidebar, .mobile-nav {
+  background: #0c0912f5;
+  border-color: var(--border);
+}
+
+.nav-item.active, .nav-item:hover {
+  background: #b18aff22;
+  border-color: #b18aff45;
+  color: var(--blue2);
+}
+
+.hero h1 {
+  color: var(--blue);
+  background: linear-gradient(115deg, #e1ccff 4%, #b58afb 60%, #a177f1);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-tag, .section-icon {
+  background: #ad85ff1f;
+  border-color: #ad85ff42;
+  color: var(--blue2);
+}
+
+.primary-action, .open-btn {
+  border-radius: 999px;
+  background: #bb96ff;
+  color: #140a24;
+  box-shadow: 0 8px 30px #a375ff33;
+}
+
+.secondary-action {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+}
+
+.profile-visual {
+  transform: none;
+  border: 1px solid #c6a5ff70;
+  border-radius: 32px;
+  background: var(--bg2);
+  box-shadow: 0 0 46px #a971ff38, 0 16px 45px #0007;
+}
+
+.profile-visual figcaption, dialog form, .back-top {
+  background: var(--bg3);
+}
+
+.reader-board, .hero-stats .stat-item, .info-card, .tl-body,
+.project-stories > *, .edu-card, .work-card {
+  background: linear-gradient(145deg, #1b1327, #100d17 70%);
+  border-color: var(--border);
+}
+
+.work-card:hover {
+  border-color: #b995ff90;
+  box-shadow: 0 14px 36px #0008, 0 0 22px #a971ff20;
+}
+
+#campus .work-topic, #exhibition .work-topic, .tag, .tl-badge {
+  background: #b18aff20;
+  color: var(--blue2);
+}
+
+.pending-cover, .cover-fallback {
+  background: linear-gradient(140deg, #241735, #110d19);
+}
+
+@media (max-width: 768px) {
+  .profile-visual {
+    border-radius: 19px;
+    box-shadow: 0 0 24px #a971ff38;
+  }
+}

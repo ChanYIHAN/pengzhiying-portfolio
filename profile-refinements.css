@@ -61,3 +61,21 @@
     padding-inline: 12px;
   }
 }
+
+.portfolio-heading {
+  scroll-margin-top: 24px;
+}
+
+.portfolio-category {
+  padding-top: 28px;
+}
+
+.portfolio-category .section-title {
+  font-size: clamp(19px, 2vw, 23px);
+}
+
+@media (max-width: 768px) {
+  .portfolio-heading {
+    scroll-margin-top: 90px;
+  }
+}

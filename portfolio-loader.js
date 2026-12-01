@@ -42,5 +42,5 @@
     if(!visible) return;
     navLinks.forEach(a => {const active=a.hash === '#'+visible.target.id;a.classList.toggle('active', active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
   },{rootMargin:'-10% 0px -65% 0px',threshold:0});
-  document.querySelectorAll('section[id]').forEach(section=>observer.observe(section));
+  document.querySelectorAll('section[id], #portfolio').forEach(section=>observer.observe(section));
 })();

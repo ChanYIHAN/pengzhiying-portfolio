@@ -136,7 +136,7 @@
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
 }
 
-.portfolio-category > .section-header > div {
+.portfolio-title-group {
   grid-area: 1 / 2;
   text-align: center;
 }
@@ -146,7 +146,9 @@
   justify-self: end;
 }
 
-.portfolio-category > .section-header > div {
+.portfolio-title-group > div {
+  width: fit-content;
+  margin-inline: auto;
   padding: 9px clamp(16px, 2.8vw, 34px);
   border: 1px solid #bd9aff77;
   border-radius: 999px;
@@ -160,13 +162,14 @@
   text-wrap: balance;
 }
 
-.portfolio-category > .section-intro {
+.portfolio-title-group > .section-intro {
+  margin: 10px 0 0;
   text-align: center;
   text-wrap: balance;
 }
 
 @media (max-width: 520px) {
-  .portfolio-category > .section-header > div {
+  .portfolio-title-group {
     max-width: 178px;
   }
 

@@ -143,3 +143,33 @@
   grid-area: 1 / 3;
   justify-self: end;
 }
+
+.portfolio-category > .section-header > div {
+  padding: 9px clamp(16px, 2.8vw, 34px);
+  border: 1px solid #bd9aff77;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #6240a7, #362251 76%);
+  box-shadow: inset 0 1px #e5d1ff26, 0 5px 20px #8d55e731;
+}
+
+.portfolio-category > .section-header .section-en {
+  margin-top: 4px;
+  color: #f0e2ff;
+  text-wrap: balance;
+}
+
+.portfolio-category > .section-intro {
+  text-align: center;
+  text-wrap: balance;
+}
+
+@media (max-width: 520px) {
+  .portfolio-category > .section-header > div {
+    max-width: 178px;
+  }
+
+  .portfolio-category > .section-header > .resume-mascot {
+    max-width: 100%;
+    min-width: 0;
+  }
+}

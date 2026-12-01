@@ -2,3 +2,60 @@
 @media(max-width:768px){.hero-profile{margin-top:72px;font-size:12px;gap:7px}.hero-profile-role{font-size:14px;line-height:1.9}.hero-intro{line-height:1.9;margin-top:16px}.partner-brands p{font-size:13px;line-height:2}.reader-board{min-height:100px}.reader-board .reader-label{margin-bottom:8px}}
 @media(max-width:360px){.hero-profile-role{font-size:13px}}
 .reader-board{overflow:hidden}
+
+.profile-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 3px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-chips li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 100%;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg3);
+}
+
+.profile-chips svg {
+  flex: none;
+  width: 17px;
+  height: 17px;
+  color: var(--blue2);
+}
+
+.hero .reader-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 20px;
+  row-gap: 12px;
+}
+
+.reader-brands {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  color: var(--text3);
+  font-size: clamp(11px, 1.05vw, 13px);
+  line-height: 1.8;
+}
+
+.reader-brands strong {
+  color: var(--blue2);
+  margin-inline-end: 6px;
+}
+
+@media (max-width: 768px) {
+  .mobile-nav {
+    gap: clamp(7px, 2.5vw, 16px);
+    padding-inline: 12px;
+  }
+}

@@ -121,8 +121,10 @@
 }
 
 .portfolio-category > .section-header > .resume-mascot {
-  width: 74px;
-  height: 68px;
+  width: clamp(63px, 7.5vw, 105px);
+  height: clamp(84px, 10vw, 140px);
+  max-width: 100%;
+  min-width: 0;
 }
 
 .sidebar .nav-item:is([href="#brand"], [href="#campus"], [href="#exhibition"], [href="#social"]) {

@@ -68,3 +68,12 @@
   transform: scale(1.25);
   animation: none;
 }
+
+@media (max-width: 520px) {
+  .project-metric {
+    container-type: inline-size;
+  }
+  .project-metric-value strong {
+    font-size: min(32px, 27cqi);
+  }
+}

@@ -1,14 +1,14 @@
 [
   {
     "id": "brand",
-    "name": "品牌整合营销",
-    "en": "INTEGRATED MARKETING",
+    "name": "整合营销方案",
+    "en": "INTEGRATED MARKETING PLANS",
     "color": "79,156,245",
     "intro": "从策略洞察到创意落地，让品牌价值被看见。",
     "items": [
       {
         "id": "brand-pending",
-        "title": "品牌整合营销案例",
+        "title": "整合营销方案",
         "pending": true
       }
     ]
@@ -227,20 +227,6 @@
       {
         "id": "gdw2026",
         "title": "2026 广州设计周「万物有感 生活有应」",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "id": "social",
-    "name": "新媒体陪跑",
-    "en": "SOCIAL MEDIA GROWTH",
-    "color": "52,211,153",
-    "intro": "内容策略、达人种草与全域传播的协同增长。",
-    "items": [
-      {
-        "id": "social-pending",
-        "title": "新媒体陪跑案例",
         "pending": true
       }
     ]

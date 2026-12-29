@@ -2,3 +2,69 @@
 @media(max-width:1150px){.project-metric-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.project-metric-value strong{font-size:34px}.project-case>h3{font-size:21px}.resume-job-company{font-size:18px}}
 @media(max-width:768px){.resume-job-top{gap:8px 14px}.resume-job-period{font-size:12px}.resume-job-company{font-size:16px}.resume-job-position{font-size:14px;margin-top:7px}.project-stories .project-case{padding:20px}.project-case .project-description{font-size:13px;line-height:1.95}.project-case>h3{font-size:19px}.project-metric-grid{gap:10px;margin-top:22px}.project-metric{padding:15px 13px;min-height:136px}.project-metric-value strong{font-size:32px}}
 @media(max-width:520px){.project-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-metric-grid>.project-metric:last-child:nth-child(odd){grid-column:1/-1}.project-metric-value strong{font-size:36px}.project-metric-label{font-size:11px}.education-block .edu-card{gap:14px}.education-block .education-period{width:100%}.resume-job-top{display:flex;flex-wrap:wrap}.resume-job-company{font-size:16px}.project-case>h3{font-size:19px}.project-case .story-label{font-size:11px}}
+
+.resume-qr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.resume-qr-card .info-card-title {
+  align-self: stretch;
+  margin-bottom: 10px;
+}
+#wechatOpen {
+  width: min(100%, 198px);
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  cursor: zoom-in;
+  margin-block: auto;
+}
+#wechatOpen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 70%;
+}
+.resume-job-top .resume-job-position {
+  margin: 0;
+  font-size: 14px;
+  color: var(--blue2);
+}
+.resume-job-heading .resume-job-company {
+  margin-top: 6px;
+}
+.resume-verbatim .tl-dot {
+  left: -23px;
+  top: 8px;
+}
+.resume-verbatim .resume-source-label {
+  color: #70baff;
+}
+.resume-grid > .info-card {
+  min-width: 0;
+}
+.resume-grid .info-row a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .main .resume-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#wechatOpen {
+  position: relative;
+  padding: 0;
+}
+#wechatOpen img {
+  position: absolute;
+  inset: 0;
+  max-width: 100%;
+  max-height: 100%;
+  transform: scale(1.25);
+  animation: none;
+}

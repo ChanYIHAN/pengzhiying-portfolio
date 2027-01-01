@@ -1,46 +1,10 @@
 [
   {
-    "id": "brand",
-    "name": "整合营销方案",
-    "en": "INTEGRATED MARKETING PLANS",
-    "color": "79,156,245",
-    "intro": "从策略洞察到创意落地，让品牌价值被看见。",
-    "items": [
-      {
-        "id": "muguang",
-        "title": "沐光 × 广州设计周整合营销",
-        "plan": {
-          "folder": "plans/10",
-          "pages": 57
-        },
-        "cover": "plans/10/cover.webp"
-      },
-      {
-        "id": "philips",
-        "title": "飞利浦影音年度营销企划",
-        "plan": {
-          "folder": "plans/11",
-          "pages": 105
-        },
-        "cover": "plans/11/cover.webp"
-      },
-      {
-        "id": "robam",
-        "title": "老板电器设计师圈层运营",
-        "plan": {
-          "folder": "plans/12",
-          "pages": 100
-        },
-        "cover": "plans/12/cover.webp"
-      }
-    ]
-  },
-  {
     "id": "campus",
-    "name": "高校赛事与线下活动",
-    "en": "CAMPUS & EVENTS",
+    "name": "高校活动&赛事运维",
+    "en": "CAMPUS EVENTS & ESPORTS",
     "color": "167,139,250",
-    "intro": "连接品牌与 Z 世代，让热爱在校园发生。",
+    "intro": "从校园活动到电竞联赛，连接品牌与高校玩家。",
     "items": [
       {
         "id": "zotac",
@@ -199,10 +163,10 @@
   },
   {
     "id": "exhibition",
-    "name": "大型展会统筹",
-    "en": "EXHIBITIONS & EXPERIENCES",
+    "name": "展会招商&整合营销",
+    "en": "EXHIBITIONS & MARKETING",
     "color": "244,114,182",
-    "intro": "科技、设计与热爱，在现场相遇。",
+    "intro": "从展会招商到品牌传播，串联线上内容与线下体验。",
     "items": [
       {
         "id": "cj2025",
@@ -306,14 +270,41 @@
           "pages": 33
         },
         "cover": "plans/9/cover.webp"
+      },
+      {
+        "id": "muguang",
+        "title": "沐光 × 广州设计周整合营销",
+        "plan": {
+          "folder": "plans/10",
+          "pages": 57
+        },
+        "cover": "plans/10/cover.webp"
+      },
+      {
+        "id": "philips",
+        "title": "飞利浦影音年度营销企划",
+        "plan": {
+          "folder": "plans/11",
+          "pages": 105
+        },
+        "cover": "plans/11/cover.webp"
+      },
+      {
+        "id": "robam",
+        "title": "老板电器设计师圈层运营",
+        "plan": {
+          "folder": "plans/12",
+          "pages": 100
+        },
+        "cover": "plans/12/cover.webp"
       }
     ]
   },
   {
     "id": "social",
-    "name": "新媒体代运营",
-    "en": "SOCIAL MEDIA MANAGEMENT",
-    "intro": "从选题到直播，打造有辨识度的品牌账号。",
+    "name": "新媒体运营&陪跑赋能",
+    "en": "SOCIAL MEDIA & COACHING",
+    "intro": "运营品牌账号，陪伴门店与专业团队做好内容。",
     "color": "177,138,255",
     "items": [
       {
@@ -345,16 +336,7 @@
           "folder": "plans/15",
           "pages": 100
         }
-      }
-    ]
-  },
-  {
-    "id": "coaching",
-    "name": "品牌陪跑运营",
-    "en": "BRAND COACHING",
-    "intro": "陪伴门店、经销商与专业团队，持续产出品牌内容。",
-    "color": "177,138,255",
-    "items": [
+      },
       {
         "id": "laomiao",
         "title": "老庙小红书 KOS 陪跑方案",

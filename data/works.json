@@ -104,7 +104,8 @@
         "tag": "高校赛事｜无畏契约｜雷神杯",
         "image": "assets/thunderobot.png",
         "metrics": [],
-        "metricsPending": true
+        "metricsPending": true,
+        "description": "以「雷神杯」串联各站高校对决，让《无畏契约》玩家在校园里组队出战。"
       },
       {
         "id": "school",
@@ -139,7 +140,8 @@
           "folder": "plans/3",
           "pages": 46
         },
-        "cover": "plans/3/cover.webp"
+        "cover": "plans/3/cover.webp",
+        "description": "把光线追踪技术讲解搬到试玩区，让粉丝在现场对战中感受画面细节的变化。"
       },
       {
         "id": "league",
@@ -148,7 +150,8 @@
           "folder": "plans/5",
           "pages": 45
         },
-        "cover": "plans/5/cover.webp"
+        "cover": "plans/5/cover.webp",
+        "description": "从城市赛到全国总决赛，沿途设置品牌试玩区，并为冠军战队安排青训体验。"
       },
       {
         "id": "superday",
@@ -157,7 +160,8 @@
           "folder": "plans/6",
           "pages": 46
         },
-        "cover": "plans/6/cover.webp"
+        "cover": "plans/6/cover.webp",
+        "description": "把 AI 工具带进校园，用论文写作、电竞对战和求职体验展示不同用法。"
       }
     ]
   },
@@ -260,7 +264,8 @@
           "folder": "plans/7",
           "pages": 57
         },
-        "cover": "plans/7/cover.webp"
+        "cover": "plans/7/cover.webp",
+        "description": "从展前探访工厂到展中直播逛展，带观众看一件家居产品如何从车间走进展厅。"
       },
       {
         "id": "awe",
@@ -269,7 +274,8 @@
           "folder": "plans/9",
           "pages": 33
         },
-        "cover": "plans/9/cover.webp"
+        "cover": "plans/9/cover.webp",
+        "description": "以「AI 家生活舱」为探展直播主场，搭配品牌短视频，演示智能家电的日常用法。"
       },
       {
         "id": "muguang",
@@ -278,7 +284,8 @@
           "folder": "plans/10",
           "pages": 57
         },
-        "cover": "plans/10/cover.webp"
+        "cover": "plans/10/cover.webp",
+        "description": "围绕「一屋千境」，通过展厅体验和设计周专访，讲述同一个家为何需要不同的光。"
       },
       {
         "id": "philips",
@@ -287,7 +294,8 @@
           "folder": "plans/11",
           "pages": 105
         },
-        "cover": "plans/11/cover.webp"
+        "cover": "plans/11/cover.webp",
+        "description": "以「听见不同，皆为热爱」为年度主题，串联校园产品众测与年末购物季推广。"
       },
       {
         "id": "robam",
@@ -296,7 +304,8 @@
           "folder": "plans/12",
           "pages": 100
         },
-        "cover": "plans/12/cover.webp"
+        "cover": "plans/12/cover.webp",
+        "description": "通过厨房设计作品评选和城市交流会，邀请设计师分享厨电融入空间的实际案例。"
       }
     ]
   },
@@ -315,7 +324,8 @@
         "plan": {
           "folder": "plans/13",
           "pages": 50
-        }
+        },
+        "description": "从玩家久坐的困扰切入，用电竞椅实测和坐姿讲解策划 B 站视频栏目。"
       },
       {
         "id": "yadea",
@@ -325,7 +335,8 @@
         "plan": {
           "folder": "plans/14",
           "pages": 99
-        }
+        },
+        "description": "把电动车骑进经典游戏场景，搭配专业评测，让 B 站观众看懂车型差异。"
       },
       {
         "id": "tcl",
@@ -335,7 +346,8 @@
         "plan": {
           "folder": "plans/15",
           "pages": 100
-        }
+        },
+        "description": "围绕日常团购和大促专场，规划家电选品、主播讲解节奏与直播后的效果复盘。"
       },
       {
         "id": "laomiao",
@@ -345,7 +357,8 @@
         "plan": {
           "folder": "plans/16",
           "pages": 87
-        }
+        },
+        "description": "辅导门店导购把顾客常问的预算和选款问题，写成小红书珠宝选购笔记。"
       },
       {
         "id": "tailg",
@@ -355,7 +368,8 @@
         "plan": {
           "folder": "plans/17",
           "pages": 84
-        }
+        },
+        "description": "带经销商从本地骑行需求中找选题，再根据笔记表现调整投放，吸引顾客到店试骑。"
       },
       {
         "id": "midea",
@@ -365,7 +379,8 @@
         "plan": {
           "folder": "plans/18",
           "pages": 67
-        }
+        },
+        "description": "把工程师的上门维修过程拍成短视频，从真实故障讲起，分享家电使用和保养技巧。"
       }
     ]
   }

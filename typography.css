@@ -36,3 +36,15 @@ body {
   .mobile-nav .mobile-brand span {display:none}
 }
 
+.main .portfolio-category .card-body :is(.work-summary,.exhibition-summary) {
+  margin: 4px 0 0;
+  font-size: clamp(14px, .89vw, 16px);
+  line-height: 1.75;
+  font-weight: 500;
+  color: #cdc6db;
+  text-wrap: pretty;
+}
+@media(max-width: 600px) {
+  .main .portfolio-category .card-body :is(.work-summary,.exhibition-summary) {font-size:15px}
+}
+.main .portfolio-category article .card-body .card-title:has(+ :is(.work-summary,.exhibition-summary)){min-height:0;height:auto;margin-bottom:6px}

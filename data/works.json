@@ -308,5 +308,83 @@
         "cover": "plans/9/cover.webp"
       }
     ]
+  },
+  {
+    "id": "social",
+    "name": "新媒体代运营",
+    "en": "SOCIAL MEDIA MANAGEMENT",
+    "intro": "从选题到直播，打造有辨识度的品牌账号。",
+    "color": "177,138,255",
+    "items": [
+      {
+        "id": "blacklyte",
+        "title": "逐夜 B站官方账号运营方案",
+        "tag": "B站运营",
+        "cover": "plans/13/cover.webp",
+        "plan": {
+          "folder": "plans/13",
+          "pages": 50
+        }
+      },
+      {
+        "id": "yadea",
+        "title": "雅迪 B站官方账号运营方案",
+        "tag": "B站运营",
+        "cover": "plans/14/cover.webp",
+        "plan": {
+          "folder": "plans/14",
+          "pages": 99
+        }
+      },
+      {
+        "id": "tcl",
+        "title": "TCL 团购官号直播方案",
+        "tag": "直播运营",
+        "cover": "plans/15/cover.webp",
+        "plan": {
+          "folder": "plans/15",
+          "pages": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "coaching",
+    "name": "品牌陪跑运营",
+    "en": "BRAND COACHING",
+    "intro": "陪伴门店、经销商与专业团队，持续产出品牌内容。",
+    "color": "177,138,255",
+    "items": [
+      {
+        "id": "laomiao",
+        "title": "老庙小红书 KOS 陪跑方案",
+        "tag": "小红书运营",
+        "cover": "plans/16/cover.webp",
+        "plan": {
+          "folder": "plans/16",
+          "pages": 87
+        }
+      },
+      {
+        "id": "tailg",
+        "title": "台铃小红书经销商赋能方案",
+        "tag": "经销商运营",
+        "cover": "plans/17/cover.webp",
+        "plan": {
+          "folder": "plans/17",
+          "pages": 84
+        }
+      },
+      {
+        "id": "midea",
+        "title": "美的「工程师 IP」运营方案",
+        "tag": "专家 IP 运营",
+        "cover": "plans/18/cover.webp",
+        "plan": {
+          "folder": "plans/18",
+          "pages": 67
+        }
+      }
+    ]
   }
 ]

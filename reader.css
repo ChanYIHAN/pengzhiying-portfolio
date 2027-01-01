@@ -26,7 +26,7 @@ body:has(#reader[open]){overflow:hidden}
 @media(max-height:500px){#reader :is(header,footer){padding:2px 8px}#reader button{height:34px}}
 .portfolio-category article:has(button[data-folder]) .card-cover:has(img[src^="plans/"]){aspect-ratio:16/9;height:auto;background:#161120}
 .portfolio-category .card-cover img[src^="plans/"]{object-fit:contain}
-#brand .work-topic{display:inline-block;font-size:12px;color:#dfceff;background:#382753;border-radius:7px;padding:4px 9px}
+:is(#brand,#social,#coaching) .work-topic{display:inline-block;font-size:12px;color:#dfceff;background:#382753;border-radius:7px;padding:4px 9px}
 :is(#campus,#exhibition) .work-result-grid{display:grid;gap:5px;padding-top:12px;border:0}
 :is(#campus,#exhibition) .work-result-grid .work-result{display:flex;visibility:visible;opacity:1;background:#2b203e;border:1px solid #493660;border-radius:10px;padding:10px 0;gap:5px}
 :is(#campus,#exhibition) .work-result-grid .work-result strong{color:#d4b9ff;font-size:clamp(16px,1.36vw,23px);letter-spacing:-.6px;white-space:nowrap}

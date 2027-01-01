@@ -127,7 +127,7 @@
   min-width: 0;
 }
 
-.sidebar .nav-item:is([href="#brand"], [href="#campus"], [href="#exhibition"], [href="#social"]) {
+.sidebar .nav-item:is([href="#brand"], [href="#campus"], [href="#exhibition"], [href="#social"], [href="#coaching"]) {
   margin-left: 16px;
 }
 

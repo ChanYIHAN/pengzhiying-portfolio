@@ -1,0 +1,38 @@
+/* Typography scales independently of the artwork and PDF viewer. */
+:root {
+  --nav-w: clamp(246px, 18vw, 268px);
+  --nav-half: calc(var(--nav-w) / 2);
+  --reading-size: clamp(16px, 1.02vw, 18px);
+}
+body {
+  font-family: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+}
+@media (min-width:1024px) {
+  .sidebar { height:100dvh; overflow-y:auto; scrollbar-width:thin; }
+  .sidebar > * { flex-shrink:0 }
+  .sidebar .nav-item { gap:7px; font-size:clamp(15px,1vw,16px); color:#ded7eb; }
+  .sidebar .nav-item-copy { gap:4px }
+  .sidebar .nav-item-copy span { white-space:nowrap; font-weight:600; line-height:1.35; }
+  .sidebar .nav-item-copy small { font:600 9.5px/1.2 Arial,sans-serif; letter-spacing:.01em; color:#a9a2bc; }
+  .sidebar .nav-item.active .nav-item-copy small { color:#d0baff }
+  .sidebar .contact-link { font-size:14px }
+}
+.main :is(.resume-source-paragraph,.project-description,.exhibition-summary,.resume-verbatim li,.edu-major) {
+  font-size:var(--reading-size); font-weight:500; line-height:1.85; color:#e0dcea;
+  -webkit-text-stroke:.012em;
+}
+.main .portfolio-category .card-title {font-size:clamp(17px,1.15vw,20px);line-height:1.5;font-weight:650}
+.main .portfolio-category .section-intro {font-size:clamp(14px,.95vw,16px);font-weight:500;color:#d6cde4}
+.main .portfolio-category .actions :is(button,a) {font-size:14px;font-weight:600}
+.main :is(#campus,#exhibition) .work-result span {font-size:12px;font-weight:500}
+.main :is(#campus,#exhibition) .work-topic {font-size:12px;font-weight:500}
+@media(max-width:1023px){
+  :root {--reading-size:clamp(15px,4vw,16px)}
+  .mobile-nav a:not(.mobile-brand) {font-size:14px;font-weight:600}
+  .main .portfolio-category .section-intro {line-height:1.6}
+}
+@media(max-width:380px){
+  .mobile-nav a:not(.mobile-brand) {font-size:13px}
+  .mobile-nav .mobile-brand span {display:none}
+}
+

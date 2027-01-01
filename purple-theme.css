@@ -90,7 +90,7 @@ body {
   background: linear-gradient(140deg, #241735, #110d19);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1023px) {
   .profile-visual {
     border-radius: 19px;
     box-shadow: 0 0 24px #a971ff38;

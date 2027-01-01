@@ -364,7 +364,7 @@
   @keyframes gateOrbit {
     to { transform: rotate(360deg); }
   }
-  @media (min-width: 769px) {
+  @media (min-width: 1024px) {
     .hero-gate__stage { display: block; }
     .hero-gate__copy {
       position: absolute;
@@ -377,7 +377,7 @@
     }
     .hero-gate__subtitle { margin-left: 0; }
   }
-  @media (max-width: 768px) {
+  @media (max-width: 1023px) {
     .hero-gate__top { top: 18px; right: 18px; left: 18px; }
     .hero-gate__brand { font-size: 12px; }
     .hero-gate__brand span { margin-top: 5px; font-size: 8px; }
@@ -975,7 +975,7 @@
   .wechat-card__footer { padding-top: 13px; border-top: 1px solid rgba(16,32,43,0.16); color: rgba(16,32,43,0.48); font: 8px/1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: 0.12em; }
   .wechat-card__footer strong { color: #197b9f; font-weight: 750; }
   .wechat-overlay__hint { position: absolute; left: clamp(28px,4.4vw,78px); bottom: clamp(24px,4.5vh,58px); z-index: 3; margin: 0; color: rgba(230,237,243,0.42); font: 9px/1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: 0.16em; }
-  @media (max-width: 768px) {
+  @media (max-width: 1023px) {
     .wechat-overlay__close { top: 18px; right: 18px; width: 47px; height: 47px; font-size: 25px; }
     .wechat-overlay__headline { top: 54%; font-size: 44vw; }
     .wechat-modal-shell { --lanyard-height: clamp(70px, 11vh, 104px); width: min(352px, calc(100vw - 30px)); }
@@ -1010,7 +1010,7 @@
     z-index: 1;
     outline: none;
   }
-  @media (max-width: 768px) {
+  @media (max-width: 1023px) {
     .sidebar { display: none; }
     .main {
       width: 100%;
@@ -2251,7 +2251,7 @@
     .ip-deco-hang { width: 86px; right: 28px; top: -26px; }
     .ip-deco-offer { width: 78px; right: 28px; top: -14px; }
   }
-  @media (max-width: 768px) {
+  @media (max-width: 1023px) {
     body {
       padding-bottom: calc(78px + env(safe-area-inset-bottom));
     }

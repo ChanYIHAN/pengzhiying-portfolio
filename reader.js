@@ -1,7 +1,7 @@
 (() => {
  const dialog=document.querySelector('#reader'), $=s=>dialog.querySelector(s)
  const stage=$('.stage'), img=$('img'), range=$('input'), status=$('[role=status]')
- let folder,page,zoom,start
+ let folder,page,zoom=1,start
  function size(factor=zoom){
    zoom=Math.max(1,Math.min(5,factor))
    if(!img.naturalWidth)return
@@ -24,10 +24,11 @@
    img.alt='第 '+page+' 页'
    img.src=folder+'/'+page+'.webp'
  }
- img.onload=()=>{status.textContent='';img.hidden=false;size(1)}
+ img.onload=()=>{status.textContent='';img.hidden=false;size()}
  img.onerror=()=>status.textContent='页面加载失败，请检查网络后重试'
  document.querySelectorAll('[data-folder]').forEach(button=>button.onclick=()=>{
    folder=button.dataset.folder
+   zoom=1
    range.max=button.dataset.pages
    $('strong').textContent=button.closest('article').querySelector('.card-title').textContent
    dialog.showModal()

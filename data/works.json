@@ -103,9 +103,25 @@
         "title": "雷神无畏契约巡回赛",
         "tag": "高校赛事｜无畏契约｜雷神杯",
         "image": "assets/thunderobot.png",
-        "metrics": [],
-        "metricsPending": true,
-        "description": "以「雷神杯」串联各站高校对决，让《无畏契约》玩家在校园里组队出战。"
+        "metrics": [
+          [
+            "200+支",
+            "报名高校战队"
+          ],
+          [
+            "4个",
+            "赛事阶段"
+          ],
+          [
+            "3万元",
+            "前三名总奖金"
+          ]
+        ],
+        "sources": [
+          "https://www.sohu.com/a/1093849953_223764",
+          "https://k.sina.com.cn/article_5617158953_14ecf0b2900101k9k2.html",
+          "assets/thunderobot.png"
+        ]
       },
       {
         "id": "school",
